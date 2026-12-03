@@ -2,6 +2,13 @@
 
 Wiki の更新履歴。`## [YYYY-MM-DD] type | title` 形式で append-only。
 
+## [2026-12-04 03:04] lint | 初回 lint: リンク切れなし、投票の記述の食い違い2か所に印
+
+- 機械 lint: この wiki は markdown リンクでつなぐので、wikilink 基準の llm-wiki の lint は「孤立 47」を出すが誤検出。markdown の相対リンクを別に調べ、49頁でリンク切れ 0、被リンク無し 0、index からの漏れ 0
+- 2回目の ingest で更新されなかった頁の古い記述: [people/suto3.md](people/suto3.md) の「数の問題でリスク許容できないに投票」は、項目の書き換えが戻され別の投票になる前の状態 → 印を付けて [threads/数の問題.md](threads/数の問題.md) を指した
+- 食い違い: [overview.md](overview.md) の「とくに感じていない 4票／今から考えておいたほうがよい 2票」は別々の投票の選択肢を並べていた → 印で両方の投票の内訳を書いた
+- 残したもの: suto3.md に Cosense の `[]` 記法が3か所残っている（スキーマは markdown リンクだけを使うと定める）。リンク先の project が raw から決められないので触っていない
+
 ## [2026-05-01] ingest | 絶対に赤リンクを作る自由を守りたい（更新版）
 
 `raw/villagepump-絶対に赤リンクを作る自由を守りたい.1hop.txt` を取り込み。前回の ingest（2026-04-30 17:06 時点）以降に追加された内容を反映。
